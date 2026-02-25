@@ -1,0 +1,16 @@
+{
+  "name": "calc-cli",
+  "version": "0.1.0",
+  "bin": {
+    "calc": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=12"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
